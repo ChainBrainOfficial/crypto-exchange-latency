@@ -392,10 +392,12 @@ Minimum specs for running ChainBrain private stack (comparable to Hetzner CX23):
 - Hetzner Nuremberg — €4.51/mo, Kraken 39ms, Binance 234ms
 - Cheapest option but poor Binance latency
 
-## Current Baseline (Austria, local machine)
+## Current Baseline (Austria, real order placement)
 
-| Exchange | Place P50 | Cancel P50 | Round-trip P50 |
-|----------|-----------|------------|----------------|
+All values are **order-to-ack round-trips** (send order/cancel → receive exchange confirmation). Market exposure (one-way) is approximately half.
+
+| Exchange | Order-to-Ack P50 | Cancel P50 | Place + Cancel |
+|----------|-----------------|------------|----------------|
 | Bitfinex | ~33ms | ~33ms | ~66ms |
 | Kraken | ~57ms | ~59ms | ~116ms |
 | Binance | ~245ms | ~243ms | ~488ms |
