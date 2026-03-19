@@ -1,0 +1,336 @@
+{
+  "timestamp": "2026-03-18T13:22:57Z",
+  "hostname": "probe-us-west4",
+  "results": [
+    {
+      "exchange": "binance",
+      "endpoint": "GET /api/v3/ping",
+      "samples": 0,
+      "iterations": 20,
+      "avg_ms": 0,
+      "p50_ms": 0,
+      "p95_ms": 0,
+      "p99_ms": 0
+    },
+    {
+      "exchange": "coinbase",
+      "endpoint": "GET /v2/time",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 86.0867,
+      "p50_ms": 84.658,
+      "p95_ms": 91.894,
+      "p99_ms": 101.385
+    },
+    {
+      "exchange": "bybit",
+      "endpoint": "GET /v5/market/time",
+      "samples": 0,
+      "iterations": 20,
+      "avg_ms": 0,
+      "p50_ms": 0,
+      "p95_ms": 0,
+      "p99_ms": 0
+    },
+    {
+      "exchange": "okx",
+      "endpoint": "GET /api/v5/public/time",
+      "samples": 18,
+      "iterations": 20,
+      "avg_ms": 169.05883333333335,
+      "p50_ms": 168.319,
+      "p95_ms": 174.405,
+      "p99_ms": 174.405
+    },
+    {
+      "exchange": "kraken",
+      "endpoint": "GET /0/public/Time",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 162.81845,
+      "p50_ms": 161.081,
+      "p95_ms": 170.253,
+      "p99_ms": 170.7
+    },
+    {
+      "exchange": "bitfinex",
+      "endpoint": "GET /v2/platform/status",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 27.03725,
+      "p50_ms": 24.568,
+      "p95_ms": 32.732,
+      "p99_ms": 50.513
+    },
+    {
+      "exchange": "htx",
+      "endpoint": "GET /v1/common/timestamp",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 182.0254,
+      "p50_ms": 124.904,
+      "p95_ms": 355.559,
+      "p99_ms": 356.377
+    },
+    {
+      "exchange": "gate",
+      "endpoint": "GET /api/v4/spot/time",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 114.2649,
+      "p50_ms": 111.274,
+      "p95_ms": 126.592,
+      "p99_ms": 136.83
+    },
+    {
+      "exchange": "kucoin",
+      "endpoint": "GET /api/v1/timestamp",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 146.7544,
+      "p50_ms": 147.457,
+      "p95_ms": 156.958,
+      "p99_ms": 160.013
+    },
+    {
+      "exchange": "mexc",
+      "endpoint": "GET /api/v3/ping",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 132.312,
+      "p50_ms": 124.321,
+      "p95_ms": 144.056,
+      "p99_ms": 191.324
+    },
+    {
+      "exchange": "crypto.com",
+      "endpoint": "GET /public/get-instruments",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 184.0623,
+      "p50_ms": 168.607,
+      "p95_ms": 272.904,
+      "p99_ms": 290.438
+    },
+    {
+      "exchange": "poloniex",
+      "endpoint": "GET /timestamp",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 155.18515,
+      "p50_ms": 137.891,
+      "p95_ms": 170.564,
+      "p99_ms": 430.578
+    },
+    {
+      "exchange": "bitstamp",
+      "endpoint": "GET /api/v2/status/",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 224.21615,
+      "p50_ms": 168.339,
+      "p95_ms": 498.555,
+      "p99_ms": 647.631
+    },
+    {
+      "exchange": "gemini",
+      "endpoint": "GET /v1/symbols",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 91.18795,
+      "p50_ms": 84.039,
+      "p95_ms": 124.847,
+      "p99_ms": 126.786
+    },
+    {
+      "exchange": "bitget",
+      "endpoint": "GET /api/v2/public/time",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 141.23614999999998,
+      "p50_ms": 136.841,
+      "p95_ms": 154.419,
+      "p99_ms": 207.511
+    },
+    {
+      "exchange": "bingx",
+      "endpoint": "GET /openApi/swap/v2/server/time",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 224.20239999999998,
+      "p50_ms": 196.698,
+      "p95_ms": 211.583,
+      "p99_ms": 718.164
+    },
+    {
+      "exchange": "deribit",
+      "endpoint": "GET /api/v2/public/get_time",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 145.0469,
+      "p50_ms": 144.301,
+      "p95_ms": 146.537,
+      "p99_ms": 152.893
+    },
+    {
+      "exchange": "phemex",
+      "endpoint": "GET /public/time",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 248.4419,
+      "p50_ms": 190.027,
+      "p95_ms": 360.378,
+      "p99_ms": 372.798
+    },
+    {
+      "exchange": "bitmex",
+      "endpoint": "GET /api/v1",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 154.78685000000002,
+      "p50_ms": 134.522,
+      "p95_ms": 234.158,
+      "p99_ms": 358.038
+    },
+    {
+      "exchange": "upbit",
+      "endpoint": "GET /v1/market/all",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 146.3981,
+      "p50_ms": 146.145,
+      "p95_ms": 149.516,
+      "p99_ms": 153.062
+    },
+    {
+      "exchange": "bithumb",
+      "endpoint": "GET /public/ticker/BTC_KRW",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 144.25815,
+      "p50_ms": 144.028,
+      "p95_ms": 145.749,
+      "p99_ms": 156.662
+    },
+    {
+      "exchange": "whitebit",
+      "endpoint": "GET /api/v4/public/time",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 204.77335,
+      "p50_ms": 182.979,
+      "p95_ms": 219.406,
+      "p99_ms": 569.468
+    },
+    {
+      "exchange": "coinex",
+      "endpoint": "GET /v2/ping",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 201.89354999999998,
+      "p50_ms": 120.489,
+      "p95_ms": 327.321,
+      "p99_ms": 327.606
+    },
+    {
+      "exchange": "lbank",
+      "endpoint": "GET /v2/timestamp.do",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 216.11405,
+      "p50_ms": 215.67,
+      "p95_ms": 219.17,
+      "p99_ms": 219.988
+    },
+    {
+      "exchange": "ascendex",
+      "endpoint": "GET /api/pro/v1/ticker",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 125.204,
+      "p50_ms": 119.067,
+      "p95_ms": 130.333,
+      "p99_ms": 225.203
+    },
+    {
+      "exchange": "btse",
+      "endpoint": "GET /spot/api/v3.2/time",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 172.81095000000002,
+      "p50_ms": 161.076,
+      "p95_ms": 175.974,
+      "p99_ms": 380.754
+    },
+    {
+      "exchange": "bitrue",
+      "endpoint": "GET /api/v1/ping",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 189.2876,
+      "p50_ms": 188.37,
+      "p95_ms": 193.519,
+      "p99_ms": 195.221
+    },
+    {
+      "exchange": "xt",
+      "endpoint": "GET /v4/public/time",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 280.4589,
+      "p50_ms": 200.422,
+      "p95_ms": 379.502,
+      "p99_ms": 382.122
+    },
+    {
+      "exchange": "toobit",
+      "endpoint": "GET /api/v1/ping",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 147.10954999999998,
+      "p50_ms": 136.275,
+      "p95_ms": 148.39,
+      "p99_ms": 336.149
+    },
+    {
+      "exchange": "hashkey",
+      "endpoint": "GET /api/v1/time",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 270.08145,
+      "p50_ms": 179.23,
+      "p95_ms": 493.084,
+      "p99_ms": 494.029
+    },
+    {
+      "exchange": "backpack",
+      "endpoint": "GET /api/v1/ping",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 122.79635,
+      "p50_ms": 122.356,
+      "p95_ms": 125.198,
+      "p99_ms": 125.59
+    },
+    {
+      "exchange": "dydx",
+      "endpoint": "GET /v4/time",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 134.8604,
+      "p50_ms": 133.392,
+      "p95_ms": 135.278,
+      "p99_ms": 167.462
+    },
+    {
+      "exchange": "hyperliquid",
+      "endpoint": "POST /info (meta)",
+      "samples": 20,
+      "iterations": 20,
+      "avg_ms": 146.92079999999999,
+      "p50_ms": 141.04,
+      "p95_ms": 180.723,
+      "p99_ms": 199.037
+    }
+  ]
+}
