@@ -43,7 +43,7 @@ Each region ran 20 iterations per endpoint from a t3.micro instance.
 | us-west-1 | N. California | **BLOCKED** |
 | us-west-2 | Oregon | **BLOCKED** |
 
-**Note:** Binance blocks all US IP addresses entirely (0/20 samples).
+**Note:** Binance geo-restricts US IP addresses (0/20 samples from US regions) — expected due to regulatory compliance (Binance.US is a separate entity).
 
 ### Bitfinex (CDN-distributed, fast globally)
 
