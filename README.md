@@ -38,9 +38,9 @@ Most major exchanges cluster in **Tokyo** (Binance, HTX, Gate.io, KuCoin, MEXC, 
 
 ### Notable Findings
 
-- **Binance blocks all US IP addresses** — 0/20 samples from 4 US regions
-- **Bitfinex hides behind Cloudflare CDN** — public endpoint latency doesn't reflect matching engine proximity (real backend is in Zug, Switzerland)
-- **Non-AWS providers match or beat AWS** in Tokyo — Linode (5.9ms) beats AWS (8.4ms), suggesting Binance may not be on AWS despite common reports
+- **You don't need AWS for optimal Binance latency** — Linode (5.9ms) beats AWS (8.4ms) in Tokyo at less than half the price. Expensive colocation is not required for single-digit millisecond latency.
+- **Bitfinex public API latency is misleading** — Cloudflare CDN shows 5.7ms from New Zealand, but real order latency is 33ms from nearby Europe. The matching engine is in Zug, Switzerland.
+- **BitMEX migrated from Dublin to Tokyo** (Aug 2025) — confirmed by our measurements
 
 Full analysis: [`results/SUMMARY.md`](results/SUMMARY.md)
 
